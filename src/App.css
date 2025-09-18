@@ -1,0 +1,72 @@
+:root {
+  --mainOpacity: rgba(0, 0, 0, 0.55);
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #fff;
+}
+
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  padding-bottom: 140px !important;
+  padding-top: 70px !important;
+}
+
+.header {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.979),
+      rgba(0, 0, 0, 0.6)), url("./images/heroComune.jpg"
+    );
+  opacity: var(--mainOpacity);
+  height: 30em !important;
+}
+
+.main-color {
+  background-color: #415A77 !important;
+}
+
+.text-main-color {
+  color: #415A77 !important;
+}
+
+.btn-primary {
+  background-color: #fff !important;
+  color: #415A77 !important;
+  border: 2px solid white !important;
+  font-weight: 600;
+}
+
+.btn-secondary {
+  background-color: #415A77 !important;
+  color: white !important;
+  border: 2px solid #415A77 !important;
+}
+
+.col-image-left {
+  background-image: url("./images/simple-agency-sw.jpg");
+  height: 25em !important;
+}
+
+.col-image-right-wd {
+  background-image: url("./images/simple-agency-wd.jpg");
+  height: 25em !important;
+}
+
+.col-image-right {
+  background-image: url("./images/simple-agency-smm.jpg");
+  height: 25em !important;
+}
+
+.col-image-left,
+.col-image-right,
+.col-image-right-wd {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 25em;
+  width: 100%;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #fff;
+}
